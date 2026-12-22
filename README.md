@@ -1,8 +1,20 @@
-# DevSecOps Workflow Test Target
+<div align="center">
 
-A small Flask fixture used to exercise the reusable security gates from [DevSecOps](https://github.com/venkatvellapalem/DevSecOps).
+# DevSecOps Test Target
 
-The application includes an intentionally unsafe code path so the workflow can demonstrate detection and failure behavior. It is a test fixture and should remain isolated from production systems.
+A deliberately unsafe Flask app that proves the DevSecOps security gates catch problems.
+
+[![Last commit](https://img.shields.io/github/last-commit/venkatvellapalem/devsecops-target-test?style=flat-square&color=2463EB)](https://github.com/venkatvellapalem/devsecops-target-test/commits/master)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-3A7C89?style=flat-square&logo=flask&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1D7FC4?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+<a href="https://github.com/venkatvellapalem/DevSecOps"><img src="https://img.shields.io/badge/Main%20project-2463EB?style=for-the-badge" alt="Main project" height="28"></a>
+<a href="https://github.com/venkatvellapalem/devsecops-target-test/actions"><img src="https://img.shields.io/badge/Workflow%20runs-14243D?style=for-the-badge" alt="Workflow runs" height="28"></a>
+
+</div>
+
+> [!WARNING]
+> This app is vulnerable on purpose. Its checks are meant to fail. Do not deploy it.
 
 ## Repository structure
 
